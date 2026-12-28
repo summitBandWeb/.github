@@ -1,5 +1,5 @@
 ## 픽합주를 소개합니다 👋
-<img width="340" height="1350" alt="007" src="https://github.com/user-attachments/assets/28fab99d-d295-4ff5-9f5e-dcffd67ee7e6" />
+<img width="340" alt="007" src="https://github.com/user-attachments/assets/28fab99d-d295-4ff5-9f5e-dcffd67ee7e6" />
 
 # **🫠합주실 빈 방, 아직도 하나씩 찾으세요?**
 
